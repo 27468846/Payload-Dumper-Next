@@ -99,7 +99,6 @@ jobs:
         with:
           name: PayloadDumper-apk
           path: PayloadDumper-*.apk
-          archive: false
 
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/')
