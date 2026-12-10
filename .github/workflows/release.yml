@@ -40,7 +40,10 @@ jobs:
           echo "$SDK/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
           yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
           "$SDK/cmdline-tools/latest/bin/sdkmanager" \
-            "platform-tools" "build-tools;37.0.0" "platforms;android-37" "ndk;${NDK_VERSION}"
+            "platform-tools" "build-tools;37.0.0" "ndk;${NDK_VERSION}"
+          # API 37 的 platform 包名带小版本号（android-37.0），缺失时交给 AGP 自动补齐
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" || \
+            echo "::warning::platforms;android-37.0 not installed, AGP will try to fetch it"
 
       - name: Install Rust toolchain
         run: |
