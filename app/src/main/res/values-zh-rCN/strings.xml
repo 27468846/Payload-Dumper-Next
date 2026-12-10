@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translated using LLM -->
+<resources>
+
+    <string name="first_start_allow_file_access">允许访问文件</string>
+    <string name="file_permission_denied">文件权限已被拒绝</string>
+    <string name="notification_perm_hint">启用通知权限以在后台处理 payload</string>
+    <string name="allow_notifications">允许通知</string>
+    <string name="nav_bar_analyze">分析</string>
+    <string name="nav_bar_logs">日志</string>
+    <string name="nav_bar_settings">设置</string>
+    <string name="nav_bar_home">家</string>
+    <string name="home_select_file">选择文件</string>
+    <string name="home_fetch_remote">获取</string>
+    <string name="home_select_or">或</string>
+    <string name="selector_header">选择 %1$s</string>
+    <string name="selector_director">目录</string>
+    <string name="payload">payload</string>
+    <string name="extract_payload_not_init">Payload 尚未初始化！</string>
+    <string name="extract_save_to">保存至：</string>
+    <string name="extract_parts_avail">可用分区 (%d)</string>
+    <string name="extract_ops_save_all">全部保存</string>
+    <string name="extract_ops_cancel_all">全部取消</string>
+    <string name="extract_ops_save">保存</string>
+    <string name="partition_status_progress">进度 %d%%</string>
+    <string name="partition_status_pending">等待中</string>
+    <string name="partition_status_verifying">正在校验…</string>
+    <string name="partition_status_done">完成</string>
+    <string name="partition_status_failed">失败</string>
+    <string name="partition_details_header">分区详情：</string>
+    <string name="partition_details_name">名称：%1$s</string>
+    <string name="partition_details_size">大小：%1$s</string>
+    <string name="partition_details_download_size">下载大小：%1$s</string>
+    <string name="partition_details_hash">Hash 值：</string>
+    <string name="partition_details_error">发生错误：</string>
+    <string name="partition_details_hash_copied">已复制到剪贴板！</string>
+    <string name="txt_internal_storage">内部存储</string>
+    <string name="selector_screen_invalid_path">该目录不存在</string>
+    <string name="selector_empty">目录为空！</string>
+    <string name="selector_no_permission">在此处没有读取权限！</string>
+    <string name="settings_concurrency">并发数：%1$s</string>
+    <string name="settings_concurrency_hint">将在下次会话中生效</string>
+    <string name="settings_buffer_size">缓冲区大小</string>
+    <string name="settings_buffer_size_hint">用于计算 SHA 校验和\n以及从远程下载</string>
+    <string name="settings_verify_hash">校验 Hash</string>
+    <string name="settings_verify_hash_hint">校验每个提取分区的校验和</string>
+    <string name="settings_overwrite_partitions">覆盖现有分区</string>
+    <string name="settings_overwrite_partitions_hint">覆盖已存在的分区\n如果禁用，已存在的分区将自动重命名为 name(i++)</string>
+    <string name="settings_auto_delete">自动删除</string>
+    <string name="settings_auto_delete_description">失败时删除输出文件</string>
+    <string name="settings_color_theme">颜色主题</string>
+    <string name="settings_color_theme_info">系统需 Android 12+</string>
+    <string name="settings_color_theme_app">应用</string>
+    <string name="settings_color_theme_system">系统</string>
+    <string name="settings_dark_theme">深色主题</string>
+    <string name="settings_dark_theme_auto">自动</string>
+    <string name="settings_dark_theme_light">浅色</string>
+    <string name="settings_dark_theme_dark">深色</string>
+    <string name="settings_about_version">版本：%1$s</string>
+    <string name="settings_about_version_desc">检查更新</string>
+    <string name="settings_about_source_code">源代码</string>
+    <string name="settings_about_author">作者</string>
+    <string name="settings_about_author_name">Rajmani Kumar</string>
+</resources>
