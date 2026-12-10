@@ -1,6 +1,6 @@
 use std::{
     fs::File,
-    io::{Read as _, Seek as _, SeekFrom},
+    io::{Read, Seek as _, SeekFrom},
     os::unix::fs::FileExt,
     path::PathBuf,
     sync::{
